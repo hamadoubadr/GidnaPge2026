@@ -1,0 +1,21 @@
+﻿     Code                DÚsignation
+  3.2.3.1                   Exutoire
+3.2.3.1.1                  's.utile'
+  3.2.3.2 Volet Ó portillon -> Volet
+3.2.3.2.1                    500x400
+3.2.3.2.2                    700x600
+  3.2.3.3                      Volet
+3.2.3.3.1                    700x600
+  3.2.3.4      Cartouche pare-flamme
+  3.2.3.5                   'Grille'
+3.2.3.5.1                 Grille ext
+3.2.3.5.2                 Grille ext
+3.2.3.5.3                 vb s.utile
+3.2.3.5.4                 vb s.utile
+  3.2.3.6              'Ventilateur'
+3.2.3.6.1      Ventilateur axial ext
+3.2.3.6.2      Ventilateur axial ext
+3.2.3.6.3      Ventilateur axial ext
+3.2.3.6.4          Ventilateur axial
+3.2.3.6.5       Ventilateur axial an
+  3.2.3.7            Gaine coupe feu

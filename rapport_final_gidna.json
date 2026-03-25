@@ -1,0 +1,401 @@
+[
+  {
+    "code": "B-04",
+    "produit_trouve": "chauffe-eau électrique",
+    "marque": "ARISTON",
+    "details": "vertical, jaquette émaillée blanche, groupe de sécurité, bloc chauffant par résistance blindée et thermostat réglable, cuve en tôle d’acier émaillé ou acier inoxydable",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "A-01",
+    "produit_trouve": "tuyau p.v.c évacuation",
+    "marque": "VAVIN ou NICOLL",
+    "details": "P.V.C M1, épaisseur 3,2 mm, assemblage par colle spéciale P.V.C, fixations à l'aide de colliers en acier galvanisé",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "A-02",
+    "produit_trouve": "tuyau p.v.c pression",
+    "marque": "Non précisée",
+    "details": "Tuyauteries en PVC PN16, dimensionnement à des vitesses de 2.0 m/s, assemblage par colle spéciale P.V.C",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "A-03",
+    "produit_trouve": "siphon de sol",
+    "marque": "Non précisée",
+    "details": "bavette en plomb, corps bronze, grille carrée en acier chromé",
+    "point_vigilance": "règles de l'art, normes et règlements en vigueur"
+  },
+  {
+    "code": "A-04",
+    "produit_trouve": "garde grève",
+    "marque": "Non précisée",
+    "details": "entrée en moignon tronconique en plomb laminé épaisseur 3mm, avec platine de côté 2D+300mm",
+    "point_vigilance": "règles de l'art, normes et règlements en vigueur"
+  },
+  {
+    "code": "A-05",
+    "produit_trouve": "station de relevage",
+    "marque": "WILO, DAB, LOWARA ou similaire",
+    "details": "deux pompes, clapets à boule, vannes d'isolement, tuyauterie en TFG, sonde de niveau, alarme, clapet et armoire électrique",
+    "point_vigilance": "règles de l'art, normes et règlements en vigueur"
+  },
+  {
+    "code": "B-01",
+    "produit_trouve": "Equipement compteur d'eau",
+    "marque": "AMENDIS",
+    "details": "Comprend le branchement général du réseau eau potable, compteur Ø, robinets d'isolement, brides, robinets de vidange, clapet de retenue, collecteur en PVC, raccords PVC / Pehd, fourreaux aux sorties des regards",
+    "point_vigilance": "Réglementation et agrément de la régie locale de distribution d'eau"
+  },
+  {
+    "code": "B-02",
+    "produit_trouve": "Tube polypropylene PPR",
+    "marque": "Non précisée",
+    "details": "Mise en œuvre conforme aux normes NFP et DTU, avec jonction à soudage par poly-fusion, repérés aux teintes conventionnelles, raccordement par manchon au piquage des descente des robinets en TAG",
+    "point_vigilance": "Normes NFP et DTU, avis technique et recommandations du fabriquant"
+  },
+  {
+    "code": "B-05",
+    "produit_trouve": "Anti-belier",
+    "marque": "Non précisée",
+    "details": "Non mentionné explicitement, mais mentionné dans le contexte de la protection des circuits",
+    "point_vigilance": "Non spécifié"
+  },
+  {
+    "code": "B-06",
+    "produit_trouve": "04 Bouches de refoulement grand débit réglables 6 à 8 m3/h construites en matière cycolac",
+    "marque": "Non précisée",
+    "details": "Bouches de refoulement grand débit réglables 6 à 8 m3/h en cycolac",
+    "point_vigilance": "Non précisé"
+  },
+  {
+    "code": "B-07",
+    "produit_trouve": "Equipement bassin d'eau",
+    "marque": "Non précisée",
+    "details": "Citerne de 1000L PEHD bleue compacte qualité alimentaire, traitée anti-UV, trou d‘homme, vidange basse 2“, couvercle avec fermeture à baïonnette démontable, poignée de transport (à vide), renforts métalliques, stabilité totale, vanne PVC 2",
+    ",\n         \"point_vigilance": "Equipement comprenant : 1 Electrovanne Ø50, 4 sondes de niveau (Tb, b, h, Th), 1 vanne d'arrêt Ø50"
+  },
+  {
+    "code": "B-09",
+    "produit_trouve": "Tube polyethylene ligne bleu",
+    "marque": "Non précisée",
+    "details": "Non mentionné explicitement, mais mentionné dans le contexte de la pose des canalisations",
+    "point_vigilance": "Non spécifié"
+  },
+  {
+    "code": "B-03",
+    "produit_trouve": "vannes d’arrêt",
+    "marque": "Non précisée",
+    "details": "à boisseau sphérique à 1/4 de tour",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "B-08",
+    "produit_trouve": "attente arrosage",
+    "marque": "Non précisée",
+    "details": "Fourniture et pose d'une attente d'arrosage pour le by-pass du réseau eau potable",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "F-01",
+    "produit_trouve": "groupe exterieur vrv 2 tubes",
+    "marque": "Non précisée",
+    "details": "monobloc entièrement testé d'usine, carrosserie en tôle d'acier galvanisé, compresseurs montés sur plot anti-vibratiles, pré-chargés en huile poluvinylether, platine de contrôle du sens de rotation des phases, résistances de carter, pressostat HP de sécurité, relai de surintensité, capteur de température de refoulement, temporisation, ventilation extérieure hélicoïdale, éléments électroniques galvanisés",
+    "point_vigilance": "règles de l'art, normes et règlements en vigueur"
+  },
+  {
+    "code": "F-02",
+    "produit_trouve": "régulation",
+    "marque": "Non précisée",
+    "details": "télécommandes de type à câble, afficheur à cristaux liquides, clavier, sélection et affichage de paramètres de fonctionnement principaux",
+    "point_vigilance": "règles de l'art, normes et règlements en vigueur"
+  },
+  {
+    "code": "F-03",
+    "produit_trouve": "kit de raccordement",
+    "marque": "Non précisée",
+    "details": "raccords frigorifiques de type Té ou Collecteur, installés verticalement ou Horizontalement",
+    "point_vigilance": "règles de l'art, normes et règlements en vigueur"
+  },
+  {
+    "code": "F-04",
+    "produit_trouve": "tubes frigorifiques calorifugés",
+    "marque": "Non précisée",
+    "details": "conduits de cuivre déshydratés de qualité frigorifique et d'une épaisseur adaptée à l'utilisation du R410a ou R32",
+    "point_vigilance": "réduction de risque d'humidité, d'impuretés créant une oxydation à l'intérieur des conduits"
+  },
+  {
+    "code": "F-05",
+    "produit_trouve": "bus de communication",
+    "marque": "Non précisée",
+    "details": "2 conducteurs de section minimale 0.75 mm2, non polarisés, blindés (tresse métallique raccordée à la masse en un point)",
+    "point_vigilance": "limitation des risques d'erreurs d'installation"
+  },
+  {
+    "code": "F-06",
+    "produit_trouve": "évacuation condensat",
+    "marque": "Non précisée",
+    "details": "réseau en tube PVC avec fixation, supports, fourreaux, assemblage et bouchons",
+    "point_vigilance": "mise en œuvre suivant les règles de l'art, les normes et règlements en vigueur"
+  },
+  {
+    "code": "F-07",
+    "produit_trouve": "Climatiseur gainable à deux tubes",
+    "marque": "Dakin, Mitsubishi électrique, Toshiba, Samsung",
+    "details": "Batterie froide à tube cuivre avec ailettes aluminium, Ventilateur centrifuge à double ouïe, Filtre régénérable efficacité à 80 % ASHRAE gravimétrique, Alimentation électrique : 220 V – 1 ph – 50 Hz, Bac à condensat et bac auxiliaire isolé au-dessous avec tubulure de vidange, Vannes d’isolement, Filtre à eau",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "F-08",
+    "produit_trouve": "Unité extérieure en Split",
+    "marque": "Non précisée",
+    "details": "Compresseur hermétique rotatif 220v-50hz, Batterie à ailettes aluminium et tubes en cuivre, Ventilateur hélicoïdal à entraînement direct, Charge de frigorigène R410, Raccords rapides, Supports extérieurs",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "F-09",
+    "produit_trouve": "gaine en laine de verre (fiber glass)",
+    "marque": "France AIR",
+    "details": "Conduit autoporteur en laine de verre classé A2, M0, revêtement intérieur et extérieur aluminium",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "F-10",
+    "produit_trouve": "Grille de soufflage carré en aluminium",
+    "marque": "France Air, TROX, MADEL ou similaire",
+    "details": "fixation par clips à friction non apparente, plénum calorifugé de raccordement latéral en acier galvanisé PFU 10, vitesse au niveau des diffuseurs : 2 à 3 m/s",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "F-11",
+    "produit_trouve": "gaine flexible calorifugée en aluminium",
+    "marque": "France-air Compriflex ou similaire",
+    "details": "classe au feu M1 ou M0, selon la longueur",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "F-12",
+    "produit_trouve": "gaine rectangulaire en tole galvanisée",
+    "marque": "Non précisée",
+    "details": "en tôle d'acier galvanisé calorifugée, assemblée par pliage, agrafage du type LOCFORMER ou équivalent",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "F-13",
+    "produit_trouve": "Gaine rectangulaire en tole galvanisée",
+    "marque": "Non précisée",
+    "details": "Non précisé",
+    "point_vigilance": "Non précisé"
+  },
+  {
+    "code": "F-14",
+    "produit_trouve": "caisson d'air neuf",
+    "marque": "France AIR, ALDES ou similaire",
+    "details": "ventilateur centrifuge, filtre G4/F9, manchettes souples à l'aspiration, plots anti-vibratiles, raccordement électrique",
+    "point_vigilance": "silencieux, possibilité de montage facile, étanchéité au raccordement"
+  },
+  {
+    "code": "F-15",
+    "produit_trouve": "clapet de dosage",
+    "marque": "Non précisée",
+    "details": "acier galvanisé avec des lames à ouverture opposée commandées par des biellettes",
+    "point_vigilance": "étanchéité intérieure assurée par une lame souple"
+  },
+  {
+    "code": "F-16",
+    "produit_trouve": "clapet pare flamme 1/2H",
+    "marque": "Non précisée",
+    "details": "Tunnel en acier galvanisé, lame mobile, mécanisme de commande externe, joint intumescent, plaque de positionnement, étanchéité de la lame mobile, fusible taré à 70°C, réarmement manuel",
+    "point_vigilance": "NF S 61-937"
+  },
+  {
+    "code": "F-17",
+    "produit_trouve": "Armoire électrique et cablage",
+    "marque": "Non précisée",
+    "details": "Coffret métallique étanche (norme IP55) avec fermeture à clef, disjoncteur magnétothermique différentiel générale réglable, disjoncteur moteur par pompe, contacteur par pompe, contacteur pour l’éclairage, horloge pour la gestion de l’éclairage, horloge pour la gestion de la filtration, voyants blancs ou jaunes pour présence de tension, interrupteur automatique/marche/arrêt sur façade, voyant vert pour marche pompe, voyant rouge pour défaut pompe, voyant pour chaque sonde niveau de la bâche tampon, plan et schéma de câblage et de raccordement posé dans l’armoire, ensemble des câbles et chemin de câble pour l’alimentation entre les groupes en terrasse et l’armoire",
+    "point_vigilance": "Protection pour : 01 Pompes hydrauliques, 01 Traitement d’eau, 04 projecteurs d’éclairage"
+  },
+  {
+    "code": "G-01",
+    "produit_trouve": "Caisson d'extraction de marque France AIR, CALADAIR, BROFER ou similaire",
+    "marque": "France AIR, CALADAIR, BROFER",
+    "details": "Ventilateur centrifuge doubles ouïes conformes à la norme E51705, manchettes souples à l'aspiration, plots anti-vibratiles, entraînement par poulie courroie, raccordement électrique sur élément de coupure installé sur caisson",
+    "point_vigilance": "norme E51705, étanchéité au raccordement du collecteur d'aspiration et de la maçonnerie"
+  },
+  {
+    "code": "G-02",
+    "produit_trouve": "gaine circulaire spiralée",
+    "marque": "Non précisée",
+    "details": "fabriquée à partir d'un feuillard galvanisé enroulé en hélice, agrafé sur lui-même, résistant à une dépression allant de 120 mm à 200 000 mm CE, dépendamment du diamètre et du type de canal utilisé",
+    "point_vigilance": "normes de tolérance pour le feuillard galvanisé"
+  },
+  {
+    "code": "G-03",
+    "produit_trouve": "gaine en tole noire calorifugée",
+    "marque": "Non précisée",
+    "details": "fabriquée à partir d'un feuillard galvanisé enroulé en hélice, agrafé sur lui-même, résistant à une dépression allant de 120 mm à 200 000 mm CE, dépendamment du diamètre et du type de canal utilisé",
+    "point_vigilance": "normes de tolérance pour le feuillard galvanisé"
+  },
+  {
+    "code": "G-04",
+    "produit_trouve": "ventouse d'extraction",
+    "marque": "Non précisée",
+    "details": "bouche en P. V. C. circulaire à forte perte de charge (5mm.CE), virole à membrane auto réglable, flexible en aluminium, collier, mastic, scotch aluminium, mastic",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "G-05",
+    "produit_trouve": "Grille d’extraction carré en aluminium",
+    "marque": "France –Air ou similaire",
+    "details": "Grille carrée en aluminium, cadre frontal périphérique profilé, extraction d'air de 28 mm, ailettes horizontales réglables individuellement, montage par vis cachées, réglage de débit d'air par volets opposés, diffusion bilatérale de section libre de passage suffisant, vitesse au niveau des diffuseurs : 2 à 3 m/s",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "G-06",
+    "produit_trouve": "Clapet coupe feu 1H autocommmande",
+    "marque": "Non précisée",
+    "details": "Clapet circulaire Coupe-feu 1H, tunnel en acier galvanisé, lame mobile en matériau réfractaire, joint d'étanchéité en caoutchouc, joint d'étanchéité de la lame mobile, joint intumescent, fusible thermique : Déclenchement auto-commandé à + 72 °C",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "G-07",
+    "produit_trouve": "Clapet anti-retour",
+    "marque": "Non précisée",
+    "details": "Fourniture et pose d'un clapet anti-retour dans la gaine d'extraction VMC",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "G-08",
+    "produit_trouve": "Clapet anti retour",
+    "marque": "Non précisée",
+    "details": "Non précisé",
+    "point_vigilance": "Non précisé"
+  },
+  {
+    "code": "H-01",
+    "produit_trouve": "caisson d'extraction de désenfumage",
+    "marque": "Non précisée",
+    "details": "centrifuge ou à transmission poulie courroie, moteur électrique à une vitesse, débit ajustable par sonde CO2 et système de régulation par mesure du taux de CO2, homologué et certifié pour résistance 400°C pendant 2 heures",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "H-02",
+    "produit_trouve": "coffret de relayage",
+    "marque": "Non précisée",
+    "details": "boîtier en plastique polycarbonate résistant aux chocs et l'eau IP 65 et au fil incandescent (950°C), boîtier de réarmement manuel avec câble CR1, boîtier d'arrêt pompier avec câble CR1, contrôleur de débit d'air, commutateur de proximité cadenassable, câblage électrique en CR1",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "H-03",
+    "produit_trouve": "arrêts pompiers",
+    "marque": "Non précisée",
+    "details": "boitiers des arrêts pompiers, câbles CR1, alimentation 24 ou 48V, chemins de câble",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "C-01",
+    "produit_trouve": "évier",
+    "marque": "Shell",
+    "details": "Pose de robinetterie, siphon en PVC, flexibles de raccordement eaux alimentations, PVC des évacuations",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "C-02",
+    "produit_trouve": "lavabo-vasque",
+    "marque": "Shell",
+    "details": "Pose de mitigeur, siphon en PVC, flexibles de raccordement eaux alimentations, PVC des évacuations",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "C-03",
+    "produit_trouve": "W.C siege a l'anglaise",
+    "marque": "Shell",
+    "details": "Pose de bati-support, douchette hygiénique, siphon en PVC, flexibles de raccordement eaux alimentations, PVC des évacuations",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "C-04",
+    "produit_trouve": "bidet suspendu",
+    "marque": "Shell",
+    "details": "Pose de Mitigeur, Siphon en PVC, Flexibles de raccordement eaux alimentations, PVC des évacuations",
+    "point_vigilance": "DCE-CH III -IND C"
+  },
+  {
+    "code": "C-05",
+    "produit_trouve": "douche à l’italienne",
+    "marque": "Non précisée",
+    "details": "caniveau de douche, grille de douche, profile mural, barre de renfort et crochet",
+    "point_vigilance": "Non précisé"
+  },
+  {
+    "code": "D-01",
+    "produit_trouve": "porte rouleaux",
+    "marque": "Non précisée",
+    "details": "Pose d’un porte rouleaux",
+    "point_vigilance": "Non précisé"
+  },
+  {
+    "code": "D-02",
+    "produit_trouve": "distributeur de savon mural",
+    "marque": "Non précisée",
+    "details": "Pose de distributeur de savon mural",
+    "point_vigilance": "Non précisé"
+  },
+  {
+    "code": "D-03",
+    "produit_trouve": "sèche-mains à air pulsé",
+    "marque": "Non précisée",
+    "details": "Pose d’un sèche-mains à air pulsé",
+    "point_vigilance": "Non précisé"
+  },
+  {
+    "code": "D-04",
+    "produit_trouve": "glace miroir",
+    "marque": "Non précisée",
+    "details": "Pose de Glace miroir y compris fixation par attaches inox., pose sur contre plaque",
+    "point_vigilance": "Non précisé"
+  },
+  {
+    "code": "E-01",
+    "produit_trouve": "Extincteur portatif",
+    "marque": "Non précisée",
+    "details": "Type d'extincteur, numéro de l'extincteur, classe de feu à combattre, numéro de l'extincteur, domaine d'utilisation",
+    "point_vigilance": "Norme ISO 7010, ISO 3864-1, ISO 3864-3"
+  },
+  {
+    "code": "E-02",
+    "produit_trouve": "Bac à sable",
+    "marque": "Non précisée",
+    "details": "Capacité de 100 litres, dimensions 700 x 350 x 480 mm, pelle à manche 1m",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "E-03",
+    "produit_trouve": "Poteau incendie",
+    "marque": "BAYARD ou équivalent",
+    "details": "Capot en tôle d'acier émaillé, corps en fonte, prises DN 100 et DN 65, massif d'ancrage en gros béton, regard 40x40 cm, tampon métallique à clef pompière, vanne d'arrêt DN 100mm",
+    "point_vigilance": "Normes et règlements en vigueur"
+  },
+  {
+    "code": "H-04",
+    "produit_trouve": "diffuseur de désenfumage",
+    "marque": "France AIR",
+    "details": "grille de désenfumage simple déflexion à ailette fixe, encadrement et ailettes profilées en aluminium extrudé",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "H-05",
+    "produit_trouve": "gaine de désenfumage",
+    "marque": "DESENFIRE",
+    "details": "gaine de désenfumage avec PV CF 1H ou 2H en panneau à base de Mortier de gypse allégé et fibré",
+    "point_vigilance": "normes et règlements en vigueur"
+  },
+  {
+    "code": "H-06",
+    "produit_trouve": "Kit Pneumatique pour cage d’escalier",
+    "marque": "Non précisée",
+    "details": "Coffret CO2 O/F conforme, module pneumatique conforme NFS 61-938, cartouches CO2 APS, coffret de commande CO2 O/S, tube cuivre Ø 5 ou 6 mm, gaine de protection",
+    "point_vigilance": "normes et règlements en vigueur"
+  }
+]

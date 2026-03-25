@@ -1,0 +1,183 @@
+Code,Désignation
+0.0,Je ne vois pas de nom d'article dans le texte fourni. Le texte semble être un nombre
+3,'Fluides'
+3.1,Je ne comprends pas bien le texte à simplifier. Pouvez-vous me donner plus de context
+3.1.1,Je ne vois pas de nom de produit dans le texte à simplifier. Le texte est un terme
+3.1.1.1,Equipement de branchement compteur général
+3.1.1.2,Equipement de branchement compteur général
+3.1.1.3,Surpresseur
+3.1.1.4,Equipement niche
+3.1.1.4.1,Nourrice
+3.1.1.4.2,Nourrice
+3.1.1.4.3,Nourrice
+3.1.1.4.4,Nourrice
+3.1.1.4.5,Nourrice
+3.1.2,Réseaux de distribution
+3.1.2.1,Réseau extérieur
+3.1.2.1.1,PVC PN16 DN75
+3.1.2.1.2,PVC PN16 DN63
+3.1.2.2,Réseau interieur
+3.1.2.2.1,Tube PPR
+3.1.2.2.1.1,Tube PPR
+3.1.2.2.1.2,PPR
+3.1.2.2.1.3,PPR
+3.1.2.2.1.4,PPR
+3.1.2.2.1.5,PPR
+3.1.2.2.1.6,PPR
+3.1.2.2.2,Tube en per
+3.1.2.2.2.1,Per
+3.1.2.2.2.2,Per
+3.1.2.2.3,Coffret de distribution
+3.1.2.2.4,Vanne d'arrêt -> Vanne
+3.1.2.2.4.1,'ø32'
+3.1.2.2.4.2,'l'unité'
+3.1.2.2.5,Anti-bélier
+3.1.2.2.6,'Robinet de puisage'
+3.1.3,Evacuation
+3.1.3.1.1,Tube PVC
+3.1.3.1.1.1,'Le mètre linéaire'
+3.1.3.1.1.2,'Le mètre linéaire'
+3.1.3.1.1.3,'Le mètre linéaire'
+3.1.3.1.1.4,'Fil'
+3.1.3.1.1.5,'Le mètre linéaire'
+3.1.3.1.1.6,'Le mètre linéaire'
+3.1.3.1.1.7,'Le mètre linéaire'
+3.1.3.1.1.8,'Le mètre linéaire'
+3.1.3.1.2,Gargouille
+3.1.3.1.3,Siphon de sol en inox
+3.1.3.1.4,Siphon de sol en fonte
+3.1.3.1.5,Fosse hydrocarbure
+3.1.3.1.6,Fosse hydrocarbure
+3.1.3.1.7,Station de relevage
+3.1.4,Appareils sanitaires
+3.1.4.1,Pose de salle de bain
+3.1.4.1.1,Lavabo
+3.1.4.1.2,W-C suspendu
+3.1.4.1.3,Equipement de douche
+3.1.4.2,Pose de salle de bain
+3.1.4.2.1,Lavabo
+3.1.4.2.2,W-C suspendu
+3.1.4.2.3,Equipement de douche
+3.1.4.3,Pose de salle de bain
+3.1.4.3.1,Lavabo
+3.1.4.3.2,W-C suspendu
+3.1.4.3.3,Corian
+3.1.4.3.4,Equipement de douche
+3.1.4.4,Pose
+3.1.4.4.1,W-C a l'anglaise
+3.1.4.4.2,'Lave mains'
+3.1.4.4.3,Equipement de douche
+3.1.4.5,Bidet
+3.1.4.6,Baignoire
+3.1.5,Je ne vois pas de produit spécifique dans le texte 'production ecs'. Puis-je vous
+3.1.5.1,Chauffe eau électrique
+3.1.5.1.1,Litres
+3.1.6,Protection contre l'incendie
+3.1.6.1,Equipement compteur eau incendie
+3.1.6.10,Prise colonne séche extérieure
+3.1.6.11,Prise colonne séche interieure
+3.1.6.12,'Bac à sable'
+3.1.6.13,'Robinet de vidange'
+3.1.6.2,Bache à eau
+3.1.6.3,Station de surpression eau incendie
+3.1.6.4,Réseau d'incendie en PVC pression
+3.1.6.5,Réseau d'incendie en t.f.g ria
+3.1.6.6,Réseau d'incendie en t.f.g cs
+3.1.6.7,Poste robinet d'incendie armé
+3.1.6.8,Extincteur à CO2
+3.1.6.9,Extincteur à eau pulvérisée
+3.1.7,Equipements piscine
+3.1.7.1,Filtration
+3.1.7.1.1,9 m3/h -> 'Pompes'
+3.1.7.2,Canalisation PVC
+3.1.7.2.1,Je ne vois pas de nom d'article spécifique dans le texte que vous avez fourni. Le
+3.1.7.3,'Pièces à sceller'
+3.1.7.3.1,'Bouche de refoulement'
+3.1.7.3.2,Skimmers
+3.1.7.3.3,Bonde de fond
+3.1.7.3.4,Prise balai
+3.1.7.3.5,Projecteur étanche
+3.1.7.4,Armoire électrique
+3.1.8,Appareils sanitaires
+3.1.8.1,Je ne vois pas de produit spécifique dans le texte. Le texte semble décrire un type de
+3.1.8.1.1,Lavabo
+3.1.8.1.2,W-C suspendu
+3.1.8.1.3,Equipement de douche
+3.1.8.2,Fourbiture
+3.1.8.2.1,Lavabo
+3.1.8.2.2,W-C suspendu
+3.1.8.2.3,Equipement de douche
+3.1.8.3,Je ne vois pas de nom de produit dans le texte fourni. Le texte semble être une description
+3.1.8.3.1,Lavabo
+3.1.8.3.2,W-C suspendu
+3.1.8.3.3,Corian
+3.1.8.3.4,Equipement de douche
+3.1.8.4,Je ne vois pas de produit spécifique dans le texte fourni. Le texte semble décrire un
+3.1.8.4.1,W-C a l'anglaise
+3.1.8.4.2,'Lave mains'
+3.1.8.4.3,Equipement de douche
+3.1.8.5,Bidet
+3.1.8.6,'Baignoire'
+3.2,Climatisation
+3.2.1,Climatisation
+3.2.1.1,VRF
+3.2.1.1.1,"'Unité extérieure' -> 'Unité extérieure' 
+
+Si vous voulez"
+3.2.1.1.1.1,'L'unité'
+3.2.1.1.1.2,'L'unité'
+3.2.1.1.1.3,'L'unité'
+3.2.1.1.1.4,'L'unité'
+3.2.1.1.1.5,'L'unité'
+3.2.1.1.2,'Unité intérieure'
+3.2.1.1.2.1,Gainable
+3.2.1.1.2.2,Gainable
+3.2.1.1.2.3,Gainable
+3.2.1.1.2.4,Gainable
+3.2.1.1.2.5,Gainable
+3.2.1.1.2.6,Gainable
+3.2.1.1.2.7,Gainable
+3.2.1.2,Liaisons frigorifiques
+3.2.1.3,Evacuateur condensat en PVC
+3.2.1.3.1,Tube
+3.2.1.4,La réponse est : 'Gaine'
+3.2.1.4.1,Gaine en pré-isolée
+3.2.1.4.2,Gaine cylindrique
+3.2.1.4.2.1,'Le mètre linéaire'
+3.2.1.4.3,Flexible calorifuge
+3.2.1.4.3.1,'Le mètre linéaire'
+3.2.2,'Ventilation'
+3.2.2.1,'Ventilateur'
+3.2.2.1.1,Ventilateur
+3.2.2.1.1.1,'Pompe'
+3.2.2.2,Je ne vois pas de texte à simplifier. Vous avez mentionné gaines mais je
+3.2.2.2.1,Gaine en tôle rectangulaire
+3.2.2.2.2,Gaine circulaire
+3.2.2.2.2.1,'Fil'
+3.2.2.2.2.2,'Fil'
+3.2.2.2.2.3,'Tube'
+3.2.2.2.2.4,'Le mètre linéaire'
+3.2.2.2.2.5,'Le mètre linéaire'
+3.2.2.3,Grilles et diffuseurs
+3.2.2.3.1,'Bouche d'extraction'
+3.2.3,Desenfumage
+3.2.3.1,Exutoire
+3.2.3.1.1,'s.utile'
+3.2.3.2,Volet à portillon -> Volet
+3.2.3.2.1,500x400
+3.2.3.2.2,700x600
+3.2.3.3,Volet
+3.2.3.3.1,700x600
+3.2.3.4,Cartouche pare-flamme
+3.2.3.5,'Grille'
+3.2.3.5.1,Grille ext
+3.2.3.5.2,Grille ext
+3.2.3.5.3,vb s.utile
+3.2.3.5.4,vb s.utile
+3.2.3.6,'Ventilateur'
+3.2.3.6.1,Ventilateur axial ext
+3.2.3.6.2,Ventilateur axial ext
+3.2.3.6.3,Ventilateur axial ext
+3.2.3.6.4,Ventilateur axial
+3.2.3.6.5,Ventilateur axial an
+3.2.3.7,Gaine coupe feu

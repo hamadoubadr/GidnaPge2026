@@ -1,0 +1,181 @@
+﻿            Code                                                                                  DÚsignation
+0            0.0         Je ne vois pas de nom d'article dans le texte fourni. Le texte semble Ûtre un nombre
+1              3                                                                                    'Fluides'
+2            3.1        Je ne comprends pas bien le texte Ó simplifier. Pouvez-vous me donner plus de context
+3          3.1.1           Je ne vois pas de nom de produit dans le texte Ó simplifier. Le texte est un terme
+4        3.1.1.1                                                   Equipement de branchement compteur gÚnÚral
+5        3.1.1.2                                                   Equipement de branchement compteur gÚnÚral
+6        3.1.1.3                                                                                  Surpresseur
+7        3.1.1.4                                                                             Equipement niche
+8      3.1.1.4.1                                                                                     Nourrice
+9      3.1.1.4.2                                                                                     Nourrice
+10     3.1.1.4.3                                                                                     Nourrice
+11     3.1.1.4.4                                                                                     Nourrice
+12     3.1.1.4.5                                                                                     Nourrice
+13         3.1.2                                                                      RÚseaux de distribution
+14       3.1.2.1                                                                             RÚseau extÚrieur
+15     3.1.2.1.1                                                                                PVC PN16 DN75
+16     3.1.2.1.2                                                                                PVC PN16 DN63
+17       3.1.2.2                                                                             RÚseau interieur
+18     3.1.2.2.1                                                                                     Tube PPR
+19   3.1.2.2.1.1                                                                                     Tube PPR
+20   3.1.2.2.1.2                                                                                          PPR
+21   3.1.2.2.1.3                                                                                          PPR
+22   3.1.2.2.1.4                                                                                          PPR
+23   3.1.2.2.1.5                                                                                          PPR
+24   3.1.2.2.1.6                                                                                          PPR
+25     3.1.2.2.2                                                                                  Tube en per
+26   3.1.2.2.2.1                                                                                          Per
+27   3.1.2.2.2.2                                                                                          Per
+28     3.1.2.2.3                                                                      Coffret de distribution
+29     3.1.2.2.4                                                                       Vanne d'arrÛt -> Vanne
+30   3.1.2.2.4.1                                                                                        '°32'
+31   3.1.2.2.4.2                                                                                    'l'unitÚ'
+32     3.1.2.2.5                                                                                  Anti-bÚlier
+33     3.1.2.2.6                                                                         'Robinet de puisage'
+34         3.1.3                                                                                   Evacuation
+35     3.1.3.1.1                                                                                     Tube PVC
+36   3.1.3.1.1.1                                                                          'Le mÞtre linÚaire'
+37   3.1.3.1.1.2                                                                          'Le mÞtre linÚaire'
+38   3.1.3.1.1.3                                                                          'Le mÞtre linÚaire'
+39   3.1.3.1.1.4                                                                                        'Fil'
+40   3.1.3.1.1.5                                                                          'Le mÞtre linÚaire'
+41   3.1.3.1.1.6                                                                          'Le mÞtre linÚaire'
+42   3.1.3.1.1.7                                                                          'Le mÞtre linÚaire'
+43   3.1.3.1.1.8                                                                          'Le mÞtre linÚaire'
+44     3.1.3.1.2                                                                                   Gargouille
+45     3.1.3.1.3                                                                        Siphon de sol en inox
+46     3.1.3.1.4                                                                       Siphon de sol en fonte
+47     3.1.3.1.5                                                                           Fosse hydrocarbure
+48     3.1.3.1.6                                                                           Fosse hydrocarbure
+49     3.1.3.1.7                                                                          Station de relevage
+50         3.1.4                                                                         Appareils sanitaires
+51       3.1.4.1                                                                        Pose de salle de bain
+52     3.1.4.1.1                                                                                       Lavabo
+53     3.1.4.1.2                                                                                 W-C suspendu
+54     3.1.4.1.3                                                                         Equipement de douche
+55       3.1.4.2                                                                        Pose de salle de bain
+56     3.1.4.2.1                                                                                       Lavabo
+57     3.1.4.2.2                                                                                 W-C suspendu
+58     3.1.4.2.3                                                                         Equipement de douche
+59       3.1.4.3                                                                        Pose de salle de bain
+60     3.1.4.3.1                                                                                       Lavabo
+61     3.1.4.3.2                                                                                 W-C suspendu
+62     3.1.4.3.3                                                                                       Corian
+63     3.1.4.3.4                                                                         Equipement de douche
+64       3.1.4.4                                                                                         Pose
+65     3.1.4.4.1                                                                             W-C a l'anglaise
+66     3.1.4.4.2                                                                                 'Lave mains'
+67     3.1.4.4.3                                                                         Equipement de douche
+68       3.1.4.5                                                                                        Bidet
+69       3.1.4.6                                                                                    Baignoire
+70         3.1.5            Je ne vois pas de produit spÚcifique dans le texte 'production ecs'. Puis-je vous
+71       3.1.5.1                                                                       Chauffe eau Úlectrique
+72     3.1.5.1.1                                                                                       Litres
+73         3.1.6                                                                 Protection contre l'incendie
+74       3.1.6.1                                                             Equipement compteur eau incendie
+75      3.1.6.10                                                               Prise colonne sÚche extÚrieure
+76      3.1.6.11                                                               Prise colonne sÚche interieure
+77      3.1.6.12                                                                                'Bac Ó sable'
+78      3.1.6.13                                                                         'Robinet de vidange'
+79       3.1.6.2                                                                                  Bache Ó eau
+80       3.1.6.3                                                          Station de surpression eau incendie
+81       3.1.6.4                                                            RÚseau d'incendie en PVC pression
+82       3.1.6.5                                                               RÚseau d'incendie en t.f.g ria
+83       3.1.6.6                                                                RÚseau d'incendie en t.f.g cs
+84       3.1.6.7                                                                Poste robinet d'incendie armÚ
+85       3.1.6.8                                                                             Extincteur Ó CO2
+86       3.1.6.9                                                                  Extincteur Ó eau pulvÚrisÚe
+87         3.1.7                                                                          Equipements piscine
+88       3.1.7.1                                                                                   Filtration
+89     3.1.7.1.1                                                                           9 m3/h -> 'Pompes'
+90       3.1.7.2                                                                             Canalisation PVC
+91     3.1.7.2.1            Je ne vois pas de nom d'article spÚcifique dans le texte que vous avez fourni. Le
+92       3.1.7.3                                                                           'PiÞces Ó sceller'
+93     3.1.7.3.1                                                                      'Bouche de refoulement'
+94     3.1.7.3.2                                                                                     Skimmers
+95     3.1.7.3.3                                                                                Bonde de fond
+96     3.1.7.3.4                                                                                  Prise balai
+97     3.1.7.3.5                                                                           Projecteur Útanche
+98       3.1.7.4                                                                           Armoire Úlectrique
+99         3.1.8                                                                         Appareils sanitaires
+100      3.1.8.1       Je ne vois pas de produit spÚcifique dans le texte. Le texte semble dÚcrire un type de
+101    3.1.8.1.1                                                                                       Lavabo
+102    3.1.8.1.2                                                                                 W-C suspendu
+103    3.1.8.1.3                                                                         Equipement de douche
+104      3.1.8.2                                                                                   Fourbiture
+105    3.1.8.2.1                                                                                       Lavabo
+106    3.1.8.2.2                                                                                 W-C suspendu
+107    3.1.8.2.3                                                                         Equipement de douche
+108      3.1.8.3  Je ne vois pas de nom de produit dans le texte fourni. Le texte semble Ûtre une description
+109    3.1.8.3.1                                                                                       Lavabo
+110    3.1.8.3.2                                                                                 W-C suspendu
+111    3.1.8.3.3                                                                                       Corian
+112    3.1.8.3.4                                                                         Equipement de douche
+113      3.1.8.4        Je ne vois pas de produit spÚcifique dans le texte fourni. Le texte semble dÚcrire un
+114    3.1.8.4.1                                                                             W-C a l'anglaise
+115    3.1.8.4.2                                                                                 'Lave mains'
+116    3.1.8.4.3                                                                         Equipement de douche
+117      3.1.8.5                                                                                        Bidet
+118      3.1.8.6                                                                                  'Baignoire'
+119          3.2                                                                                Climatisation
+120        3.2.1                                                                                Climatisation
+121      3.2.1.1                                                                                          VRF
+122    3.2.1.1.1                                  'UnitÚ extÚrieure' -> 'UnitÚ extÚrieure' \n\nSi vous voulez
+123  3.2.1.1.1.1                                                                                    'L'unitÚ'
+124  3.2.1.1.1.2                                                                                    'L'unitÚ'
+125  3.2.1.1.1.3                                                                                    'L'unitÚ'
+126  3.2.1.1.1.4                                                                                    'L'unitÚ'
+127  3.2.1.1.1.5                                                                                    'L'unitÚ'
+128    3.2.1.1.2                                                                           'UnitÚ intÚrieure'
+129  3.2.1.1.2.1                                                                                     Gainable
+130  3.2.1.1.2.2                                                                                     Gainable
+131  3.2.1.1.2.3                                                                                     Gainable
+132  3.2.1.1.2.4                                                                                     Gainable
+133  3.2.1.1.2.5                                                                                     Gainable
+134  3.2.1.1.2.6                                                                                     Gainable
+135  3.2.1.1.2.7                                                                                     Gainable
+136      3.2.1.2                                                                       Liaisons frigorifiques
+137      3.2.1.3                                                                  Evacuateur condensat en PVC
+138    3.2.1.3.1                                                                                         Tube
+139      3.2.1.4                                                                     La rÚponse est : 'Gaine'
+140    3.2.1.4.1                                                                          Gaine en prÚ-isolÚe
+141    3.2.1.4.2                                                                            Gaine cylindrique
+142  3.2.1.4.2.1                                                                          'Le mÞtre linÚaire'
+143    3.2.1.4.3                                                                          Flexible calorifuge
+144  3.2.1.4.3.1                                                                          'Le mÞtre linÚaire'
+145        3.2.2                                                                                'Ventilation'
+146      3.2.2.1                                                                                'Ventilateur'
+147    3.2.2.1.1                                                                                  Ventilateur
+148  3.2.2.1.1.1                                                                                      'Pompe'
+149      3.2.2.2                     Je ne vois pas de texte Ó simplifier. Vous avez mentionnÚ gaines mais je
+150    3.2.2.2.1                                                                  Gaine en t¶le rectangulaire
+151    3.2.2.2.2                                                                             Gaine circulaire
+152  3.2.2.2.2.1                                                                                        'Fil'
+153  3.2.2.2.2.2                                                                                        'Fil'
+154  3.2.2.2.2.3                                                                                       'Tube'
+155  3.2.2.2.2.4                                                                          'Le mÞtre linÚaire'
+156  3.2.2.2.2.5                                                                          'Le mÞtre linÚaire'
+157      3.2.2.3                                                                        Grilles et diffuseurs
+158    3.2.2.3.1                                                                        'Bouche d'extraction'
+159        3.2.3                                                                                  Desenfumage
+160      3.2.3.1                                                                                     Exutoire
+161    3.2.3.1.1                                                                                    's.utile'
+162      3.2.3.2                                                                   Volet Ó portillon -> Volet
+163    3.2.3.2.1                                                                                      500x400
+164    3.2.3.2.2                                                                                      700x600
+165      3.2.3.3                                                                                        Volet
+166    3.2.3.3.1                                                                                      700x600
+167      3.2.3.4                                                                        Cartouche pare-flamme
+168      3.2.3.5                                                                                     'Grille'
+169    3.2.3.5.1                                                                                   Grille ext
+170    3.2.3.5.2                                                                                   Grille ext
+171    3.2.3.5.3                                                                                   vb s.utile
+172    3.2.3.5.4                                                                                   vb s.utile
+173      3.2.3.6                                                                                'Ventilateur'
+174    3.2.3.6.1                                                                        Ventilateur axial ext
+175    3.2.3.6.2                                                                        Ventilateur axial ext
+176    3.2.3.6.3                                                                        Ventilateur axial ext
+177    3.2.3.6.4                                                                            Ventilateur axial
+178    3.2.3.6.5                                                                         Ventilateur axial an
+179      3.2.3.7                                                                              Gaine coupe feu
